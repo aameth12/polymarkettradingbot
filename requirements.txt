@@ -1,0 +1,10 @@
+aiohttp==3.9.5
+aiosqlite==0.20.0
+python-telegram-bot==21.3
+web3==6.20.1
+requests==2.32.3
+python-dotenv==1.0.1
+schedule==1.2.2
+loguru==0.7.2
+pydantic==2.7.4
+numpy==1.26.4
